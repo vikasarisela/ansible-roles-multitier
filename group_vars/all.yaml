@@ -1,0 +1,9 @@
+MONGODB_HOST: mongodb-{{ env }}.devopslearning.fun # mongodb-dev.devopslearning.fun
+REDIS_HOST: redis-{{ env }}.devopslearning.fun
+CATALOGUE_HOST: catalogue.backend-alb-{{ env }}.devopslearning.fun
+CART_HOST: cart.backend-alb-{{ env }}.devopslearning.fun
+USER_HOST: user.backend-alb-{{ env }}.devopslearning.fun
+RABBITMQ_HOST: rabbitmq-{{ env }}.devopslearning.fun
+MYSQL_HOST: mysql-{{ env }}.devopslearning.fun
+SHIPPING_HOST: shipping.backend-alb-{{ env }}.devopslearning.fun
+PAYMENT_HOST: payment.backend-alb-{{ env }}.devopslearning.fun
